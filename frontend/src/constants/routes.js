@@ -3,6 +3,8 @@ export const routes = {
   login: '/login',
   dashboard: '/dashboard',
   letters: '/letters',
+  letterEditor: '/editor',
+  letterViewer: '/letters',
   journal: '/journal',
   gallery: '/gallery',
   timeline: '/timeline',

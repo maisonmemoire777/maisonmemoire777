@@ -1,14 +1,11 @@
-import React from 'react'
+import HeroSection from "../../components/home/HeroSection";
 
-const Landing = () => {
+function Landing() {
   return (
-    <div className="min-h-screen bg-paper flex items-center justify-center">
-      <div className="text-center">
-        <h1 className="font-display text-5xl text-chocolate mb-4">Until We Meet</h1>
-        <p className="font-body text-xl text-coffee italic">A space for us.</p>
-      </div>
+    <div className="min-h-screen bg-[#F8F3EA] overflow-hidden">
+      <HeroSection />
     </div>
-  )
+  );
 }
 
-export default Landing
+export default Landing;
