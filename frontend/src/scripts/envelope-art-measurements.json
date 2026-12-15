@@ -1,0 +1,212 @@
+[
+  {
+    "file": "envelope1.png",
+    "canvas": [
+      736,
+      736
+    ],
+    "bbox": {
+      "minX": 43,
+      "minY": 113,
+      "w": 647,
+      "h": 520
+    },
+    "aspect": 1.2442,
+    "apex": 0.69,
+    "confidence": 1.76,
+    "score": 6,
+    "median": 3.4,
+    "leftScore": 7,
+    "rightScore": 6,
+    "flap": [
+      233,
+      215,
+      187
+    ],
+    "body": [
+      212,
+      176,
+      127
+    ],
+    "belowApex": [
+      239,
+      223,
+      189
+    ]
+  },
+  {
+    "file": "envelope2.png",
+    "canvas": [
+      735,
+      630
+    ],
+    "bbox": {
+      "minX": 138,
+      "minY": 120,
+      "w": 469,
+      "h": 434
+    },
+    "aspect": 1.0806,
+    "apex": 0.7,
+    "confidence": 5.37,
+    "score": 16.1,
+    "median": 2.99,
+    "leftScore": 16.1,
+    "rightScore": 17.3,
+    "flap": [
+      254,
+      253,
+      251
+    ],
+    "body": [
+      225,
+      207,
+      185
+    ],
+    "belowApex": [
+      254,
+      251,
+      244
+    ]
+  },
+  {
+    "file": "envelope3.png",
+    "canvas": [
+      735,
+      511
+    ],
+    "bbox": {
+      "minX": 16,
+      "minY": 15,
+      "w": 704,
+      "h": 481
+    },
+    "aspect": 1.4636,
+    "apex": 0.59,
+    "confidence": 1.48,
+    "score": 7.4,
+    "median": 5,
+    "leftScore": 7.7,
+    "rightScore": 7.4,
+    "flap": [
+      201,
+      180,
+      149
+    ],
+    "body": [
+      187,
+      151,
+      116
+    ],
+    "belowApex": [
+      139,
+      48,
+      26
+    ]
+  },
+  {
+    "file": "envelope4.png",
+    "canvas": [
+      736,
+      736
+    ],
+    "bbox": {
+      "minX": 125,
+      "minY": 185,
+      "w": 494,
+      "h": 377
+    },
+    "aspect": 1.3103,
+    "apex": 0.715,
+    "confidence": 1.93,
+    "score": 3.9,
+    "median": 2,
+    "leftScore": 3.9,
+    "rightScore": 4.7,
+    "flap": [
+      234,
+      210,
+      176
+    ],
+    "body": [
+      207,
+      167,
+      120
+    ],
+    "belowApex": [
+      231,
+      208,
+      175
+    ]
+  },
+  {
+    "file": "envelope5.png",
+    "canvas": [
+      640,
+      640
+    ],
+    "bbox": {
+      "minX": 50,
+      "minY": 45,
+      "w": 542,
+      "h": 509
+    },
+    "aspect": 1.0648,
+    "apex": 0.695,
+    "confidence": 0.94,
+    "score": 3.5,
+    "median": 3.69,
+    "leftScore": 3.5,
+    "rightScore": 6.8,
+    "flap": [
+      97,
+      108,
+      87
+    ],
+    "body": [
+      101,
+      59,
+      53
+    ],
+    "belowApex": [
+      224,
+      199,
+      167
+    ]
+  },
+  {
+    "file": "envelope6.png",
+    "canvas": [
+      640,
+      640
+    ],
+    "bbox": {
+      "minX": 53,
+      "minY": 60,
+      "w": 528,
+      "h": 493
+    },
+    "aspect": 1.071,
+    "apex": 0.535,
+    "confidence": 1.59,
+    "score": 9.2,
+    "median": 5.77,
+    "leftScore": 9.2,
+    "rightScore": 9.3,
+    "flap": [
+      209,
+      188,
+      166
+    ],
+    "body": [
+      164,
+      146,
+      135
+    ],
+    "belowApex": [
+      239,
+      224,
+      209
+    ]
+  }
+]

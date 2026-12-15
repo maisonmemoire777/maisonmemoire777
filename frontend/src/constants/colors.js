@@ -1,0 +1,16 @@
+export const colors = {
+  paper: '#f8f3ea',
+  paperDark: '#e8e0d0',
+  rose: '#d4a5a5',
+  roseDeep: '#b8868f',
+  coffee: '#6f4e37',
+  coffeeLight: '#a68b6c',
+  gold: '#c5a059',
+  goldLight: '#e5d3a8',
+  sage: '#9caf88',
+  sageDark: '#7a8f6a',
+  chocolate: '#5d4037',
+  chocolateLight: '#795548',
+  ink: '#2d2420',
+  inkMuted: '#5c534a',
+}
