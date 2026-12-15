@@ -1,0 +1,33 @@
+{
+  "info": {
+    "mainRect": {
+      "x": 280,
+      "y": 0,
+      "width": 1160,
+      "height": 900,
+      "top": 0,
+      "right": 1440,
+      "bottom": 900,
+      "left": 280
+    },
+    "sidebarRect": {
+      "x": 0,
+      "y": 0,
+      "width": 280,
+      "height": 900,
+      "top": 0,
+      "right": 280,
+      "bottom": 900,
+      "left": 0
+    },
+    "mainScrollHeight": 2650,
+    "mainClientHeight": 900,
+    "bodyScrollHeight": 900,
+    "bodyClientHeight": 900,
+    "hasMemoryChest": true,
+    "hasContinue": true,
+    "hasRecent": true,
+    "hasStats": false
+  },
+  "errors": []
+}
